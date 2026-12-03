@@ -21,18 +21,9 @@ type Tile = {
   icon: ComponentType<{ className?: string }>;
 };
 
+// Order matters: the first tile is the large "primary" one, and each tile
+// takes the media at the same position in the `media` prop.
 const tiles: Tile[] = [
-  {
-    title: "Personal Training",
-    copy: "1:1 coaching built around your level, goals, and pace.",
-    href: "/personal-training",
-    cta: "Book 1:1 Session",
-    imageAlt:
-      "Coach delivering one-to-one boxing and fitness instruction at Bodyjunkies",
-    videoAriaLabel:
-      "Personal training footage with one-to-one coaching at Bodyjunkies",
-    icon: Users,
-  },
   {
     title: "Boxing Classes",
     copy: "Small-group bagwork, pads and technique for every level.",
@@ -43,6 +34,17 @@ const tiles: Tile[] = [
     videoAriaLabel:
       "Boxing class footage inside the Bodyjunkies studio",
     icon: CalendarDays,
+  },
+  {
+    title: "Personal Training",
+    copy: "1:1 coaching built around your level, goals, and pace.",
+    href: "/personal-training",
+    cta: "Book 1:1 Session",
+    imageAlt:
+      "Coach delivering one-to-one boxing and fitness instruction at Bodyjunkies",
+    videoAriaLabel:
+      "Personal training footage with one-to-one coaching at Bodyjunkies",
+    icon: Users,
   },
   {
     title: "Pricing & Memberships",

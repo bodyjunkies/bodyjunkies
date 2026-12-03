@@ -314,8 +314,8 @@ export default async function Home() {
 
       <ServicesBento
         media={[
-          media.serviceAssets[0],
           "/assets/Carousel/boxing-studio-north-london-hiit-conditioning-bodyjunkies-02%20%281%29.webp",
+          media.serviceAssets[0],
           "/assets/womens-boxing-north-london-fitness-boxing-bodyjunkies-04%20%281%29.webp",
         ].filter(Boolean) as string[]}
       />
