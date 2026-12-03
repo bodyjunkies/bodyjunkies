@@ -1,3 +1,4 @@
+import { FittestCallout } from "./components/fittest-callout";
 import { GatewaySplit } from "./components/gateway-split";
 import { HomeHero } from "./components/home-hero";
 import { ReviewsCarousel } from "./components/reviews-carousel";
@@ -314,10 +315,12 @@ export default async function Home() {
       <ServicesBento
         media={[
           media.serviceAssets[0],
-          "/assets/%28WEB%29BODYJUNKIES_210124_1301.webp",
+          "/assets/Carousel/boxing-studio-north-london-hiit-conditioning-bodyjunkies-02%20%281%29.webp",
           "/assets/womens-boxing-north-london-fitness-boxing-bodyjunkies-04%20%281%29.webp",
         ].filter(Boolean) as string[]}
       />
+
+      <FittestCallout />
 
       <section
         id="reviews"

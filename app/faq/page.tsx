@@ -53,7 +53,15 @@ const faqs = [
   },
   {
     q: "Is there a membership option?",
-    a: "Yes. We offer monthly memberships including B-Unlimited for unlimited classes, B-12 for 12 credits, and B-8 for 8 credits. All memberships include progress tracking and nutrition plans.",
+    a: "Yes. We offer monthly memberships including B-Unlimited for unlimited classes, B-12 for 12 credits, and B-8 for 8 credits. Every membership includes the Fittest Pro app, with your workout plan, nutrition plan, progress tracking and direct contact with your coach between sessions.",
+  },
+  {
+    q: "What is the Fittest app?",
+    a: "Fittest is the coaching app we've partnered with, included with every monthly membership. It connects you with your Bodyjunkies coach between sessions: share your health and training data from your watch, follow your workout and nutrition plans, track your progress, and see your heart rate live on the studio screens during class.",
+  },
+  {
+    q: "Do I need to buy a heart-rate belt for Fittest?",
+    a: "No. Fittest works with the watch or tracker you already own, including Apple Watch, Garmin, WHOOP, Polar, Fitbit, Amazfit and Android watches, as well as most Bluetooth heart-rate straps.",
   },
   {
     q: "Can I try a single session before committing?",

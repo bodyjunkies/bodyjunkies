@@ -1,19 +1,24 @@
 import Link from "next/link";
-import {
-  ArrowLeft,
-  ArrowRight,
-  CalendarDays,
-  LineChart,
-  UtensilsCrossed,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight, Smartphone } from "lucide-react";
+import { FittestLearnMoreLink } from "../components/fittest-callout";
+import { FITTEST_BENEFITS } from "../lib/fittest";
 import { buildPageMetadata } from "../lib/seo";
 
 export const metadata = buildPageMetadata({
   title: "Pricing & Memberships | Bodyjunkies",
   description:
-    "Explore Bodyjunkies pricing pathways: Starter Pack, memberships, class packs, and personal training options in Islington.",
+    "Explore Bodyjunkies pricing pathways: Starter Pack, memberships with the Fittest coaching app included, class packs, and personal training options in Islington.",
   path: "/pricing",
 });
+
+function FittestIncluded() {
+  return (
+    <p className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[var(--bj-orange)]">
+      <Smartphone className="h-3.5 w-3.5" aria-hidden />
+      Fittest Pro app included
+    </p>
+  );
+}
 
 export default function PricingPage() {
   return (
@@ -123,7 +128,10 @@ export default function PricingPage() {
             </Link>
           </div>
 
-          <div className="mt-6 rounded-xl border border-white/15 bg-black/20 p-4 sm:p-5">
+          <div
+            id="memberships"
+            className="mt-6 scroll-mt-24 rounded-xl border border-white/15 bg-black/20 p-4 sm:p-5"
+          >
             <h2 className="border-b border-white/15 pb-3 text-lg font-black uppercase tracking-[0.12em] text-white sm:text-xl">
               Memberships
             </h2>
@@ -144,6 +152,7 @@ export default function PricingPage() {
                     <p className="mt-2 text-sm text-white/85">
                       Unlimited class access every month to fuel your fire.
                     </p>
+                    <FittestIncluded />
                   </div>
                   <span className="mt-4 inline-flex items-center gap-2 rounded-full bg-[var(--bj-red)] px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-white">
                     Start B-Unlimited
@@ -167,6 +176,7 @@ export default function PricingPage() {
                       12 class credits every month to fuel your fire. Unused
                       credits roll over once.
                     </p>
+                    <FittestIncluded />
                   </div>
                   <span className="mt-4 inline-flex items-center gap-2 rounded-full bg-[var(--bj-red)] px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-white">
                     Start B-12
@@ -190,6 +200,7 @@ export default function PricingPage() {
                       8 class credits every month to fuel your fire. Unused credits
                       roll over once.
                     </p>
+                    <FittestIncluded />
                   </div>
                   <span className="mt-4 inline-flex items-center gap-2 rounded-full bg-[var(--bj-red)] px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-white">
                     Start B-8
@@ -199,56 +210,42 @@ export default function PricingPage() {
               </Link>
             </div>
 
-            <div className="border-t border-white/10 pt-5 sm:pt-6">
+            <div className="mt-6 border-t border-white/10 pt-5 sm:pt-6">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
                 What&apos;s included
               </p>
-              <div className="mt-4 grid gap-4 sm:grid-cols-3">
-                <article className="rounded-xl border border-white/20 bg-white/5 p-5">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15">
-                    <LineChart
-                      className="h-4 w-4 text-white"
-                      aria-hidden
-                    />
-                  </span>
-                  <h3 className="mt-3 text-lg font-black uppercase text-white">
-                    Monthly Progress Tracking
-                  </h3>
-                  <p className="mt-2 text-sm text-white/85">
-                    More than just a number. Record your monthly measurements in
-                    your Momence profile to celebrate how your body is evolving
-                    and see the results of your dedication.
-                  </p>
-                </article>
-                <article className="rounded-xl border border-white/20 bg-white/5 p-5">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15">
-                    <UtensilsCrossed
-                      className="h-4 w-4 text-white"
-                      aria-hidden
-                    />
-                  </span>
-                  <h3 className="mt-3 text-lg font-black uppercase text-white">
-                    Your 7-Day Lifestyle Fuel
-                  </h3>
-                  <p className="mt-2 text-sm text-white/85">
-                    {`Nourishment made simple. Access our curated eating plans for Healthy Living, Vitality & Growth, or Body Composition, designed to help you feel energized all week long.`}
-                  </p>
-                </article>
-                <article className="rounded-xl border border-white/20 bg-white/5 p-5">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15">
-                    <CalendarDays
-                      className="h-4 w-4 text-white"
-                      aria-hidden
-                    />
-                  </span>
-                  <h3 className="mt-3 text-lg font-black uppercase text-white">
-                    Weekly Featured Session
-                  </h3>
-                  <p className="mt-2 text-sm text-white/85">
-                    {`Keep your routine fresh and inspired with our 'Workout of the Week'—extra guidance to help you find your rhythm and stay on track.`}
-                  </p>
-                </article>
-              </div>
+              <h3 className="mt-3 text-xl font-black uppercase text-white sm:text-2xl">
+                Every membership includes Fittest Pro
+              </h3>
+              <p className="mt-2 max-w-3xl text-sm text-white/85">
+                We&apos;ve partnered with Fittest to keep you and your
+                Bodyjunkies coach connected between sessions: your plans, your
+                data and your progress, all in one app.
+              </p>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {FITTEST_BENEFITS.map((benefit) => {
+                  const Icon = benefit.icon;
+                  return (
+                    <li
+                      key={benefit.title}
+                      className="flex gap-3 rounded-xl border border-white/20 bg-white/5 p-4"
+                    >
+                      <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/15">
+                        <Icon className="h-4 w-4 text-white" aria-hidden />
+                      </span>
+                      <div>
+                        <h4 className="text-sm font-black uppercase tracking-[0.04em] text-white">
+                          {benefit.title}
+                        </h4>
+                        <p className="mt-1 text-sm text-white/80">
+                          {benefit.summary}
+                        </p>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+              <FittestLearnMoreLink className="mt-5" />
             </div>
           </div>
 

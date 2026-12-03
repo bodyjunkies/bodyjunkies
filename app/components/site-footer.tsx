@@ -14,6 +14,7 @@ const quickLinks = [
   { label: "Classes", href: "/classes" },
   { label: "Schedule", href: "/schedule" },
   { label: "Pricing", href: "/pricing" },
+  { label: "Fittest App", href: "/fittest" },
   { label: "First Session", href: "/first-session" },
   { label: "White Collar Boxing", href: "/white-collar-boxing" },
   { label: "FAQ", href: "/faq" },

@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, Dumbbell, Users, Wallet } from "lucide-react";
+import { ArrowRight, CalendarDays, Users, Wallet } from "lucide-react";
 import type { ComponentType } from "react";
 import { getVideoSourceCandidates } from "../lib/video";
 
@@ -34,15 +34,15 @@ const tiles: Tile[] = [
     icon: Users,
   },
   {
-    title: "Strength & Conditioning",
-    copy: "Compound strength work built for the ring and beyond.",
-    href: "/schedule",
-    cta: "Book S&C Session",
+    title: "Boxing Classes",
+    copy: "Small-group bagwork, pads and technique for every level.",
+    href: "/classes",
+    cta: "View Class Schedule",
     imageAlt:
-      "Members working through a strength and conditioning block at Bodyjunkies",
+      "Members working the heavy bags during a Bodyjunkies boxing class",
     videoAriaLabel:
-      "Strength and conditioning training footage inside the Bodyjunkies studio",
-    icon: Dumbbell,
+      "Boxing class footage inside the Bodyjunkies studio",
+    icon: CalendarDays,
   },
   {
     title: "Pricing & Memberships",

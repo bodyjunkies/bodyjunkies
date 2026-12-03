@@ -9,6 +9,7 @@ const routes = [
   "/taster-session",
   "/personal-training",
   "/pricing",
+  "/fittest",
   "/faq",
   "/first-session",
   "/contact",
