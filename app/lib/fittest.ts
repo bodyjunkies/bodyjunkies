@@ -19,6 +19,11 @@ export const FITTEST_SETUP_ANCHOR = "get-set-up";
 export const FITTEST_LEARN_MORE_LABEL =
   "Learn more about Fittest and how it works with your Bodyjunkies coach";
 
+// Headline for the homepage block and the /fittest hero. Fittest is framed as
+// a working partnership with your coach towards your goals, not just an app.
+export const FITTEST_HEADLINE =
+  "Your Goals, Planned And Tracked With Your Coach";
+
 export type AppStoreLinks = { ios: string; android: string };
 
 // Search results also show an unrelated app called "The Fittest", so link

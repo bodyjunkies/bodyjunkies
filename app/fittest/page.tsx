@@ -6,6 +6,7 @@ import {
   BODYJUNKIES_APP_LINKS,
   FITTEST_APP_LINKS,
   FITTEST_BENEFITS,
+  FITTEST_HEADLINE,
   FITTEST_SETUP_ANCHOR,
   FITTEST_WEARABLES,
   type AppStoreLinks,
@@ -108,20 +109,18 @@ export default function FittestPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
               Bodyjunkies × Fittest
             </p>
-            <h1 className="mt-3 text-4xl font-black uppercase leading-[0.95] text-white sm:text-5xl">
-              Your Coach
-              <br />
-              In Your Pocket
+            <h1 className="mt-3 max-w-4xl text-balance text-4xl font-black uppercase leading-[0.95] text-white sm:text-5xl">
+              {FITTEST_HEADLINE}
             </h1>
             <p className="mt-4 max-w-2xl text-sm text-white/90 sm:text-base">
               Every Bodyjunkies membership includes{" "}
               <span className="font-bold text-white">Fittest Pro</span>, the app
-              that keeps you connected to your coach between sessions.
+              you and your coach share to work towards your goals.
             </p>
             <p className="mt-3 max-w-2xl text-sm text-white/90 sm:text-base">
-              Share your health and training data, follow a workout and
-              nutrition plan built around your goals, and see your progress
-              stack up round by round.
+              Your workout plan, nutrition plan, watch data, check-ins and
+              progress all sit in one place, so your coach can see what&apos;s
+              working and adjust your plan as you go.
             </p>
             <p className="mt-5 inline-flex rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-white/90">
               Included in every membership

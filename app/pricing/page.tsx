@@ -218,8 +218,8 @@ export default function PricingPage() {
                 Every membership includes Fittest Pro
               </h3>
               <p className="mt-2 max-w-3xl text-sm text-white/85">
-                We&apos;ve partnered with Fittest to keep you and your
-                Bodyjunkies coach connected between sessions: your plans, your
+                We&apos;ve partnered with Fittest so you and your Bodyjunkies
+                coach can work towards your goals together: your plans, your
                 data and your progress, all in one app.
               </p>
               <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

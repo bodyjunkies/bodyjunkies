@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import {
   FITTEST_BENEFITS,
+  FITTEST_HEADLINE,
   FITTEST_LEARN_MORE_LABEL,
   FITTEST_PATH,
 } from "../lib/fittest";
@@ -60,16 +61,17 @@ export function FittestCallout() {
             </p>
             <h2
               id="fittest-callout-heading"
-              className="mt-3 text-3xl font-black uppercase text-white sm:text-4xl"
+              className="mt-3 text-balance text-3xl font-black uppercase text-white sm:text-4xl"
             >
-              Your Coach In Your Pocket
+              {FITTEST_HEADLINE}
             </h2>
             <p className="mt-4 max-w-xl text-sm text-white/80 sm:text-base">
               We&apos;ve partnered with{" "}
-              <span className="font-bold text-white">Fittest</span> so your
-              coaching doesn&apos;t stop when class ends. Share your health and
-              training data with your Bodyjunkies coach, follow your workout and
-              nutrition plans, and track your progress, all in one app.
+              <span className="font-bold text-white">Fittest</span> so you and
+              your Bodyjunkies coach can work towards your goals together. Your
+              training and nutrition plans, the health data from your watch and
+              your progress all sit in one app, so your coach sees the full
+              picture and can adjust your plan as you go.
             </p>
           </div>
 
