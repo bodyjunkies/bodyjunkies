@@ -39,7 +39,7 @@ export function DesktopHeader() {
           aria-label="Bodyjunkies home"
         >
           <Image
-            src="/assets/bodyjunkies-white-text.png"
+            src="/brand/bj-logo-orange-white-text-on-dark.png"
             alt=""
             width={150}
             height={40}
