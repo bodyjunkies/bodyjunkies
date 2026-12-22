@@ -6,7 +6,7 @@ import { buildPageMetadata } from "../lib/seo";
 export const metadata = buildPageMetadata({
   title: "Starter Pack | Bodyjunkies",
   description:
-    "Get started with the Starter Pack — gloves, the Boxing Induction, and group session at Bodyjunkies.",
+    "Get started with the £49 Starter Pack at Bodyjunkies: 10 days of unlimited boxing sessions, brand new gloves and wraps to keep, and a personalised Boxing Induction.",
   path: "/starter-pack",
 });
 
@@ -29,8 +29,9 @@ export default function StarterPackPage() {
             Starter Pack £49
           </h1>
           <p className="mt-3 max-w-2xl text-sm text-white/80 sm:text-base">
-            Gloves, the Boxing Induction, and group session. Complete checkout
-            below.
+            10 days of unlimited boxing sessions, brand new gloves and wraps to
+            keep, and a personalised Boxing Induction to start. Complete
+            checkout below.
           </p>
           <p className="mt-2 max-w-2xl text-xs uppercase tracking-[0.16em] text-white/65">
             Once complete, your confirmation arrives immediately by email.
@@ -47,15 +48,27 @@ export default function StarterPackPage() {
             What&apos;s Included
           </h2>
           <ul className="mt-3 grid gap-2 text-sm text-white/85 sm:grid-cols-2 sm:text-base">
-            <li>Boxing gloves and wraps to keep — yours from day one</li>
-            <li>The Boxing Induction to build technique and confidence</li>
-            <li>Live coaching cues, pacing options, and clear standards</li>
-            <li>Full access to the Bodyjunkies schedule once you start</li>
+            <li>
+              10 days of unlimited small group sessions, from the day after your
+              induction
+            </li>
+            <li>Brand new boxing gloves and wraps - yours to keep</li>
+            <li>
+              Starts with a personalised Boxing Induction (1 to 3 people)
+            </li>
+            <li>
+              Money-back guarantee: if it&apos;s not for you, tell your coach at
+              your induction and get your £49 back
+            </li>
           </ul>
         </section>
         <div className="overflow-hidden rounded-2xl border border-white/15 bg-white/[0.02] p-0">
           <StarterPackEmbed />
         </div>
+        <p className="mt-3 text-xs text-white/70 sm:text-sm">
+          Refund: hand back the gloves, keep the wraps. One Starter Pack per
+          person.
+        </p>
         <section className="mt-6 grid gap-4 sm:grid-cols-2">
           <article className="rounded-xl border border-white/15 bg-black/20 p-5">
             <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-white/70">

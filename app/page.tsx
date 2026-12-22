@@ -116,7 +116,7 @@ export default async function Home() {
             "@type": "Service",
             name: "Starter Pack",
             description:
-              "Boxing gloves and wraps to keep, a personalised boxing induction and a small group training session, with a money-back guarantee.",
+              "10 days of unlimited small group sessions, brand new boxing gloves and wraps to keep, and a personalised Boxing Induction to start, with a money-back guarantee.",
           },
         },
         {
@@ -254,7 +254,7 @@ export default async function Home() {
         name: "How do I get started at Bodyjunkies?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Start with the £49 Starter Pack, which includes boxing gloves and wraps to keep, a personalised boxing induction and a small group session, with a money-back guarantee. Or book a £15 Taster Session to try a single session first.",
+          text: "Start with the £49 Starter Pack, which gives you 10 days of unlimited small group sessions, brand new boxing gloves and wraps to keep, and a personalised Boxing Induction to start, with a money-back guarantee. Or book a £15 Taster Session to try a single session first.",
         },
       },
       {
@@ -485,8 +485,9 @@ export default async function Home() {
             the best shape of your life.
           </p>
           <p className="mt-3 max-w-2xl text-sm text-white/80 sm:text-base">
-            New to boxing? Start with the Starter Pack to build your base and{" "}
-            <span className="font-bold">receive your boxing gloves and wraps as part of your kit.</span>
+            New to boxing? Start with the Starter Pack:{" "}
+            <span className="font-bold">10 days of unlimited sessions</span>,
+            plus boxing gloves and wraps to keep.
           </p>
           <div className="mt-6 flex flex-col items-start gap-3">
             <Link

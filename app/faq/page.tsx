@@ -45,7 +45,7 @@ const faqs = [
   },
   {
     q: "What does the Starter Pack include?",
-    a: "The Starter Pack is £49 and includes the Boxing Induction and a group session, plus your own pair of boxing gloves and wraps to keep. It is designed to give beginners a proper foundation.",
+    a: "The Starter Pack is £49. You get 10 days of unlimited small group sessions and a brand new pair of boxing gloves and wraps to keep. It starts with a personalised Boxing Induction, and the 10 days begin the day after it. If it's not for you, tell your coach at your induction and get your £49 back. One Starter Pack per person. It is designed to give beginners a proper foundation.",
   },
   {
     q: "Do you offer personal training?",
