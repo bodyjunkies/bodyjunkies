@@ -272,7 +272,7 @@ export default function PricingPage() {
                     </h3>
                     <p className="mt-1 text-2xl font-black text-white">£180.00</p>
                     <p className="mt-2 text-sm text-white/85">
-                      10 sessions to be used within 3 months from first use.
+                      10 sessions to be used within 3 months from the day you buy it.
                       One-off payment.
                     </p>
                   </div>
@@ -297,7 +297,7 @@ export default function PricingPage() {
                     </h3>
                     <p className="mt-1 text-2xl font-black text-white">£100.00</p>
                     <p className="mt-2 text-sm text-white/85">
-                      5 sessions to be used within 2 months from first use.
+                      5 sessions to be used within 2 months from the day you buy it.
                       One-off payment.
                     </p>
                   </div>
