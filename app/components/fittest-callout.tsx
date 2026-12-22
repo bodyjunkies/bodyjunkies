@@ -50,7 +50,7 @@ export function FittestCallout() {
       <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-white/[0.03] p-6 sm:p-8">
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(110%_90%_at_0%_0%,rgba(246,149,35,0.16)_0%,rgba(246,149,35,0)_60%)]"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(110%_90%_at_0%_0%,rgba(255,137,0,0.16)_0%,rgba(255,137,0,0)_60%)]"
         />
         {/* Phones: copy, benefits, then the link. Desktop: copy and link on
             the left, benefits on the right. */}

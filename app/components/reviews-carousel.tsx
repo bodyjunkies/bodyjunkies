@@ -38,7 +38,7 @@ function ReviewCard({
         <article className="relative h-full rounded-2xl border border-white/15 bg-white/[0.04] p-5 transition-colors duration-200 group-hover:border-white/35 group-hover:bg-white/[0.08]">
           <div className="mb-3 flex gap-0.5" aria-label={`${rating} out of 5 stars`}>
             {Array.from({ length: rating }).map((_, i) => (
-              <Star key={i} className="size-3.5 fill-[#F69523] text-[#F69523]" aria-hidden="true" />
+              <Star key={i} className="size-3.5 fill-[#FF8900] text-[#FF8900]" aria-hidden="true" />
             ))}
           </div>
           <p className="text-sm font-bold leading-relaxed text-white">&ldquo;{summary}&rdquo;</p>

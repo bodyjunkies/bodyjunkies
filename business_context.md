@@ -14,7 +14,7 @@ globs: ["**/*"]
 ## Brand Identity (The "Bodyjunkies" Look)
 - **Aesthetic:** Inspired by [BLOK London](https://www.bloklondon.com/)—minimalist, high-contrast, bold, and direct.
 - **Primary Palette:** Navy Blue (#221E3A), White (#FFFFFF), and Black (#000000).
-- **Accents:** Hero Fire Red (#940405) and Outlaw Spark Orange (#F69523).
+- **Accents:** Hero Fire Red (#940405) and Outlaw Spark Orange (#FF8900).
 - **Typography:** Nourd Bold (Headings), Aileron Regular (Body), and Monument Hollow (Hero Statements).
 
 ## The User Journey (The "Strong Gateway")

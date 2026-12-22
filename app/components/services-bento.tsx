@@ -133,7 +133,7 @@ export function ServicesBento({ media }: ServicesBentoProps) {
                             />
                           )
                         ) : (
-                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_10%_10%,#f69523_0%,#221e3a_45%,#000000_100%)]" />
+                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_10%_10%,#ff8900_0%,#221e3a_45%,#000000_100%)]" />
                         )}
                         <div className="absolute inset-0 bg-black/65 transition-colors group-hover:bg-black/55" />
                         <div className={`relative z-10 flex flex-col justify-between p-5 ${isPrimaryTile ? "min-h-[16.5rem]" : "min-h-[14rem]"}`}>
@@ -226,7 +226,7 @@ export function ServicesBento({ media }: ServicesBentoProps) {
                     />
                   )
                 ) : (
-                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_10%_10%,#f69523_0%,#221e3a_45%,#000000_100%)]" />
+                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_10%_10%,#ff8900_0%,#221e3a_45%,#000000_100%)]" />
                 )}
                 <div className="absolute inset-0 bg-black/55 transition-colors group-hover:bg-black/45" />
 

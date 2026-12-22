@@ -37,7 +37,7 @@ Apply this skill whenever you create or modify UI, components, or pages in the B
 - **Text / space:** White `#FFFFFF`
 - **Edge / contrast:** Black `#000000`
 - **Primary CTA / hero:** Red `#940405`
-- **Secondary accent / community:** Orange `#F69523`
+- **Secondary accent / community:** Orange `#FF8900`
 - **Cards (mobile):** Glassmorphism where it fits depth without cluttering.
 - **Buttons:** Primary = Hero Red; hover/active = subtle scale (e.g. `scale-105`).
 - **Layout:** Plenty of negative space; avoid clutter.
