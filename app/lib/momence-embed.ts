@@ -8,6 +8,8 @@ export const MOMENCE_HOST_ID = "93353";
 // membershipId to its purchase tracking redirect (see BookingConfirmedTracker),
 // so purchases can be labelled. Values are list prices for one-off products.
 const MOMENCE_PRODUCTS = new Map<string, { product: string; value?: number }>([
+  ["1014189", { product: "starter_pack", value: 49 }],
+  // Previous Starter Pack package, replaced December 2026.
   ["539286", { product: "starter_pack", value: 49 }],
   ["676912", { product: "taster_session", value: 15 }],
   ["780449", { product: "b5_pack", value: 100 }],

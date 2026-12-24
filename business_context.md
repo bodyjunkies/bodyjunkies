@@ -110,7 +110,7 @@ globs: ["**/*"]
     }
 </style>
 
-- **Direct Checkout for Starter Pack:** https://momence.com/Bodyjunkies/membership/Intro-Package/539286
+- **Direct Checkout for Starter Pack:** https://momence.com/Bodyjunkies/membership/Starter-Pack/1014189
 
 ## Social Proof & SEO
 - **Highlight:** "90+ Google Reviews."

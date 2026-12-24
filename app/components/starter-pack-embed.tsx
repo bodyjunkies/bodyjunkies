@@ -3,7 +3,7 @@
 import { useMomenceIframe } from "../hooks/use-momence-iframe";
 
 const STARTER_PACK_URL =
-  "https://momence.com/Bodyjunkies/membership/Intro-Package/539286";
+  "https://momence.com/Bodyjunkies/membership/Starter-Pack/1014189";
 
 export function StarterPackEmbed() {
   const iframe = useMomenceIframe({ src: STARTER_PACK_URL });
