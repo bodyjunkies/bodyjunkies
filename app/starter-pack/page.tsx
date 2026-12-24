@@ -6,7 +6,7 @@ import { buildPageMetadata } from "../lib/seo";
 export const metadata = buildPageMetadata({
   title: "Starter Pack | Bodyjunkies",
   description:
-    "Get started with the £49 Starter Pack at Bodyjunkies: 10 days of unlimited boxing sessions, brand new gloves and wraps to keep, and a personalised Boxing Induction.",
+    "Get started with the £49 Starter Pack at Bodyjunkies: 10 days of unlimited training sessions, brand new boxing gloves and wraps to keep, and a personalised Boxing Induction first.",
   path: "/starter-pack",
 });
 
@@ -29,9 +29,10 @@ export default function StarterPackPage() {
             Starter Pack £49
           </h1>
           <p className="mt-3 max-w-2xl text-sm text-white/80 sm:text-base">
-            10 days of unlimited boxing sessions, brand new gloves and wraps to
-            keep, and a personalised Boxing Induction to start. Complete
-            checkout below.
+            For anyone with no boxing experience. Your personalised Boxing
+            Induction comes first, then 10 days of unlimited training sessions,
+            with brand new boxing gloves and wraps to keep. Complete checkout
+            below.
           </p>
           <p className="mt-2 max-w-2xl text-xs uppercase tracking-[0.16em] text-white/65">
             Once complete, your confirmation arrives immediately by email.
@@ -49,25 +50,36 @@ export default function StarterPackPage() {
           </h2>
           <ul className="mt-3 grid gap-2 text-sm text-white/85 sm:grid-cols-2 sm:text-base">
             <li>
-              10 days of unlimited small group sessions, from the day after your
-              induction
-            </li>
-            <li>Brand new boxing gloves and wraps - yours to keep</li>
-            <li>
-              Starts with a personalised Boxing Induction (1 to 3 people)
+              10 days of unlimited training sessions (our small group
+              sessions). Day 1 is the day after your induction, and access
+              stops at the end of day 10
             </li>
             <li>
-              Money-back guarantee: if it&apos;s not for you, tell your coach at
-              your induction and get your £49 back
+              Brand new boxing gloves and wraps, yours to keep. You get them at
+              your induction
+            </li>
+            <li>
+              A personalised Boxing Induction (45 minutes) with a coach. This
+              comes first, before your 10 days start
+            </li>
+            <li>
+              Money-back guarantee: if the studio isn&apos;t for you, tell your
+              coach at your induction and get your full £49 back
             </li>
           </ul>
+          <p className="mt-4 text-sm text-white/85 sm:text-base">
+            <span className="font-bold text-white">Worth £140 in total:</span>{" "}
+            gloves and wraps £45, induction £30, 10 days of sessions £65.
+          </p>
         </section>
         <div className="overflow-hidden rounded-2xl border border-white/15 bg-white/[0.02] p-0">
           <StarterPackEmbed />
         </div>
         <p className="mt-3 text-xs text-white/70 sm:text-sm">
-          Refund: hand back the gloves, keep the wraps. One Starter Pack per
-          person.
+          Money-back guarantee: tell your coach during your induction or as it
+          ends, hand back the gloves and keep the wraps, and you get your full
+          £49 back by the end of the next day. Once the induction is over, the
+          guarantee no longer applies. One Starter Pack per person.
         </p>
         <section className="mt-6 grid gap-4 sm:grid-cols-2">
           <article className="rounded-xl border border-white/15 bg-black/20 p-5">
@@ -75,11 +87,10 @@ export default function StarterPackPage() {
               Who It&apos;s For
             </h2>
             <p className="mt-2 text-sm text-white/85 sm:text-base">
-              Total beginners and anyone returning to training. The Starter
-              Pack pathway is built so you can step into a small-group boxing
-              class with a coach beside you, learn the fundamentals at the
-              right pace, and keep the kit you trained in. No prior
-              experience required.
+              Anyone with no boxing experience. You learn the fundamentals
+              with a coach at your Boxing Induction first, then step into our
+              small group sessions with your own gloves and wraps. One pack
+              per person.
             </p>
           </article>
           <article className="rounded-xl border border-white/15 bg-black/20 p-5">

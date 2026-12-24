@@ -57,7 +57,7 @@ export default function PricingPage() {
                   </h2>
                   <p className="mt-2 text-4xl font-black uppercase text-white">£49</p>
                   <p className="mt-3 text-sm text-white/85">
-                    Perfect for beginners. <span className="font-bold text-white">10 days of unlimited boxing sessions, plus brand new gloves and wraps to keep.</span> It starts with a personalised Boxing Induction.
+                    Perfect for beginners. <span className="font-bold text-white">10 days of unlimited training sessions, plus brand new boxing gloves and wraps to keep.</span> Your personalised Boxing Induction comes first.
                   </p>
                 </div>
                 <span className="mt-5 inline-flex items-center gap-2 rounded-full bg-[var(--bj-red)] px-5 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-white">

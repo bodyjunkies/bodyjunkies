@@ -64,8 +64,9 @@ export function GatewaySplit({
                   The Gloves
                 </h2>
                 <p className="max-w-sm text-[15px] leading-relaxed text-white/85 sm:text-base">
-                  <span className="font-bold">10 days of unlimited sessions</span>,
-                  plus boxing gloves and wraps to keep.
+                  <span className="font-bold">10 days of unlimited training sessions</span>,
+                  plus boxing gloves and wraps to keep. Your Boxing Induction
+                  comes first.
                 </p>
                 <p className="text-xs font-medium uppercase tracking-[0.12em] text-white/75">
                   No experience needed.

@@ -116,7 +116,7 @@ export default async function Home() {
             "@type": "Service",
             name: "Starter Pack",
             description:
-              "10 days of unlimited small group sessions, brand new boxing gloves and wraps to keep, and a personalised Boxing Induction to start, with a money-back guarantee.",
+              "10 days of unlimited training sessions, brand new boxing gloves and wraps to keep, and a personalised Boxing Induction, which comes first. Money-back guarantee if you tell your coach at your induction.",
           },
         },
         {
@@ -254,7 +254,7 @@ export default async function Home() {
         name: "How do I get started at Bodyjunkies?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Start with the £49 Starter Pack, which gives you 10 days of unlimited small group sessions, brand new boxing gloves and wraps to keep, and a personalised Boxing Induction to start, with a money-back guarantee. Or book a £15 Taster Session to try a single session first.",
+          text: "Start with the £49 Starter Pack, which gives you 10 days of unlimited training sessions, brand new boxing gloves and wraps to keep, and a personalised Boxing Induction, which comes first. If the studio is not for you, tell your coach at your induction and get your £49 back. Or book a £15 Taster Session to try a single session first.",
         },
       },
       {
@@ -486,8 +486,9 @@ export default async function Home() {
           </p>
           <p className="mt-3 max-w-2xl text-sm text-white/80 sm:text-base">
             New to boxing? Start with the Starter Pack:{" "}
-            <span className="font-bold">10 days of unlimited sessions</span>,
-            plus boxing gloves and wraps to keep.
+            <span className="font-bold">10 days of unlimited training sessions</span>,
+            plus boxing gloves and wraps to keep. Your Boxing Induction comes
+            first.
           </p>
           <div className="mt-6 flex flex-col items-start gap-3">
             <Link
